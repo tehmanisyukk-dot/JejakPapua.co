@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Daerah Papua</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Literata:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module" src="https://js.arcgis.com/4.34/embeddable-components/"></script>
+    
+</head>
+<body>
+
+    <div id="audio-container">
+        <div id="audio-button">►</div>
+        <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="1">
+    </div>
+    <audio id="background-music" src="Yamko Rambe Yamko.mp3" loop></audio>
+    <header>
+        <div class="slider">
+            <div class="slides">
+                <div class="slide fade">
+                    <img src="raja-ampat.jpg" alt="Raja Ampat">
+                    <div class="caption">
+                        <h2>Raja Ampat</h2>
+                        <p>Surga tersembunyi di timur Indonesia dengan keindahan bawah laut yang mendunia.</p>
+                    </div>
+                </div>
+                <div class="slide fade">
+                    <img src="lembah-baliem.jpg" alt="Lembah Baliem">
+                    <div class="caption">
+                        <h2>Lembah Baliem</h2>
+                        <p>Rumah bagi Suku Dani dengan tradisi kuno yang masih terjaga di dataran tinggi Papua.</p>
+                    </div>
+                </div>
+                <div class="slide fade">
+                    <img src="cendrawasih.jpg" alt="Burung Cendrawasih">
+                    <div class="caption">
+                        <h2>Burung Cendrawasih</h2>
+                        <p>Dikenal sebagai "Bird of Paradise", ikon fauna kebanggaan tanah Papua.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Profil</a></li> 
+            <li><a href="index.html#sejarah">Sejarah</a></li>
+            <li><a href="index.html#makanan">Makanan Khas</a></li>
+            <li><a href="index.html#adat">Adat & Tradisi</a></li>
+            <li><a href="index.html#peta">Peta</a></li>
+            <li><a href="index.html#video">Video</a></li>
+            <li><a href="about.html">About Us</a></li> 
+        </ul>
+    </nav>
+
+
+    <section id="profil" class="section">
+        <h2>Profil Papua</h2>
+        <div class="content">
+            <img src="Mount_Jayawijaya.jpg" alt="Profil Papua">
+            <div>
+                <p>Papua adalah provinsi di Indonesia yang terletak di bagian barat pulau Nugini. Dikenal dengan kekayaan alamnya yang melimpah, dari puncak bersalju Puncak Jaya hingga keindahan terumbu karang di Raja Ampat. Papua memiliki keanekaragaman hayati dan budaya yang luar biasa, menjadi rumah bagi ratusan suku asli.</p>
+                <button class="open-modal-btn" 
+                        data-title="Profil Lengkap Papua" 
+                        data-content="
+                        <p>Papua adalah sebuah provinsi di Indonesia dengan status otonomi khusus. Wilayah ini mencakup sebagian besar bagian barat Pulau Papua.</p><p>Ibu kota provinsi ini adalah Jayapura. Secara geografis, Papua memiliki topografi yang sangat beragam, mulai dari pesisir pantai, rawa-rawa luas, hutan hujan tropis lebat, hingga pegunungan tinggi yang puncaknya diselimuti salju abadi, seperti Puncak Jaya (Carstensz Pyramid) yang merupakan titik tertinggi di Indonesia.</p><p>Keanekaragaman hayati di Papua sangat luar biasa, menjadikannya salah satu area dengan biodiversitas terkaya di dunia. Flora dan faunanya unik, termasuk kanguru pohon, kasuari, dan tentunya burung Cenderawasih yang menjadi ikon.</p>
+                        
+                        <hr style='margin: 20px 0;'>
+                        <h4 style='color: #65320d;'>In English</h4>
+                        <p style='font-style: italic;'>Papua is a province in Indonesia with special autonomy status. This region covers most of the western part of the island of New Guinea.</p><p style='font-style: italic;'>The provincial capital is Jayapura. Geographically, Papua has a very diverse topography, ranging from coastlines, vast swamps, dense tropical rainforests, to high mountains whose peaks are covered in eternal snow, such as Puncak Jaya (Carstensz Pyramid), which is the highest point in Indonesia.</p><p style='font-style: italic;'>The biodiversity in Papua is extraordinary, making it one of the richest areas of biodiversity in the world. Its flora and fauna are unique, including tree kangaroos, cassowaries, and of course the Cenderawasih (Bird of Paradise) which is an icon.</p>
+                        
+                        <hr style='margin: 20px 0;'>
+                        <h4 style='color: #65320d;'>在中文</h4>
+                        <p>巴布亚是印度尼西亚的一个省份，享有特别自治地位。该地区覆盖了新几内亚岛西部的大部分地区。</p><p>省会是查亚普拉。在地理上，巴布亚的地形非常多样化，从海岸线、广阔的沼泽、茂密的热带雨林，到高峰被永恒积雪覆盖的高山，例如印度尼西亚的最高点潘查克贾亚（卡斯滕金字塔）。</p><p>巴布亚的生物多样性非常出色，使其成为世界上生物多样性最丰富的地区之一。其动植物群独特，包括树袋鼠、食火鸡，当然还有已成为其标志的天堂鸟（Cenderawasih）。</p>
+
+                        <hr style='margin: 20px 0;'>
+                        <h4 style='color: #65320d;'>باللغة العربية</h4>
+                        <p dir='rtl'>بابوا هي مقاطعة في إندونيسIA تتمتع بوضع حكم ذاتي خاص. تغطي هذه المنطقة معظم الجزء الغربي من جزيرة غينيا الجديدة.</p><p dir='rtl'>عاصمة المقاطعة هي جايابورا. جغراfiًا، تتمتع بابوا بتضarيس متنوعة للغاية، تتراوح من السواحل والمستنقعات الشاسعة والغابات الاستوائية المطيرة الكثيفة، إلى الجبال العالية التي تغطي قممها الثلوج الأBDية، مثل بONشاك جايا (هرم كارستينز)، وهو أعلى نقطة في إندونيسIA.</p><p dir='rtl'>التنوع البيولوجي في بابوا استثنائي، مما يجعلها واحدة من أغنى مناطق التنوع البيولوجI di Dunia. نباتاتها وحيواناتها فريدة من نوعها، بما في ذلك الكنغر الشجري، وطائر الشبنم، وبالطبع طائر الجنة (Cenderawasih) الذي يعد رمزًا لها.</p>
+                        ">
+                    Baca Selengkapnya
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="sejarah" class="section">
+        <h2>Sejarah Papua</h2>
+        <div class="content">
+            <img src="PEPERA.jpg" alt="Sejarah Papua">
+            <div>
+                <p>Sejarah Papua diwarnai oleh berbagai kerajaan lokal dan kontak awal dengan pelaut dari Eropa dan Asia. Wilayah ini menjadi bagian dari Hindia Belanda dan kemudian mengalami proses integrasi ke Indonesia melalui Penentuan Pendapat Rakyat (PEPERA) pada tahun 1969. Sejak itu, Papua terus berkembang dengan dinamika sosial dan politiknya yang unik.</p>
+                <button class="open-modal-btn"
+                        data-title="Sejarah Lengkap Papua"
+                        data-content="
+                        <p>Kontak pertama dengan dunia luar diyakini terjadi melalui pedagang dari Sriwijaya dan Majapahit. Bangsa Eropa pertama yang mendarat adalah pelaut Spanyol dan Portugis pada abad ke-16.</p><p>Pada tahun 1828, Belanda mengklaim kedaulatan atas bagian barat pulau ini dan mendirikan pos pemerintahan di Manokwari. Wilayah ini dikenal sebagai Nugini Belanda (Nederlands-Nieuw-Guinea).</p><p>Setelah Indonesia merdeka pada 1945, Belanda tidak langsung menyerahkan Papua. Sengketa ini baru berakhir pada tahun 1962 melalui Perjanjian New York, yang menyerahkan administrasi Papua ke PBB (UNTEA) dan kemudian ke Indonesia pada 1963. Puncaknya adalah Penentuan Pendapat Rakyat (PEPERA) pada tahun 1969 yang mengukuhkan status Papua sebagai bagian dari Republik Indonesia.</p>
+                        
+                        <hr style='margin: 20px 0;'>
+                        <h4 style='color: #65320d;'>In English</h4>
+                        <p style='font-style: italic;'>First contact with the outside world is believed to have occurred through traders from Srivijaya and Majapahit. The first Europeans to land were Spanish and Portuguese sailors in the 16th century.</p><p style='font-style: italic;'>In 1828, the Dutch claimed sovereignty over the western part of the island and established a government post in Manokwari. This area became known as Dutch New Guinea (Nederlands-Nieuw-Guinea).</p><p style='font-style: italic;'>After Indonesia's independence in 1945, the Dutch did not immediately hand over Papua. This dispute finally ended in 1962 through the New York Agreement, which handed over Papua's administration to the UN (UNTEA) and then to Indonesia in 1963. The culmination was the Act of Free Choice (PEPERA) in 1969, which confirmed Papua's status as part of the Republic of Indonesia.</p>
+
+                        <hr style='margin: 20px 0;'>
+                        <h4 style='color: #65320d;'>在中文</h4>
+                        <p>据信，与外界的首次接触是通过来自三佛齐（Sriwijaya）和满者伯夷（Majapahit）的商人发生的。最早登陆的欧洲人是16世纪的西班牙和葡萄牙水手。</p><p>1828年，荷兰声称对该岛西部拥有主权，并在马诺克瓦里（Manokwari）设立了政府哨所。该地区被称为荷属新几内亚（Nederlands-Nieuw-Guinea）。</p><p>1945年印度尼西亚独立后，荷兰并未立即移交巴布亚。这场争端直到1962年通过《纽约协议》才结束，该协议将巴布亚的管理权移交给联合国（UNTEA），随后于1963年移交给印度尼西亚。最终高潮是1969年的《自由选择法案》（PEPERA），该法案确立了巴布亚作为印度尼西亚共和国一部分的地位。</p>
+
+                        <hr style='margin: 20px 0;'>
+                        <h4 style='color: #65320d;'>باللغة العربية</h4>
+                        <p dir='rtl'>يُعتقد أن الاتصال الأول بالعالم الخارجي قد حدث من خلال تجار من srivijaya وماجاباهيت. كان البحارة الإسبان والبرtغاليون في القرن السادس عشر هم أول الأوروبيين الذين هبطوا على الجزيرة。</p><p dir='rtl'>في عام 1828، أعلنت هولندا سيادتها على الجزء الغربي من الجزيرة وأنشأت مركزًا حكوميًا في مانوكواري. أصبحت هذه المنطقة تُعرف باسم غينيا الجديدة الهولندية (Nederlands-Nieuw-Guinea).</p><p dir='rtl'>بعد استقلال إندونيسIA في عام 1945، لم تسلم هولندا بابوا على الفور. لم ينته هذا النزاع إلا في عام 1962 بموجب اتفاقية نيويورك، التي سلمت إدارة بابوا إلى الأمم المتحدة (UNTEA) ثم إلى إندونيسIA في عام 1963. وبلغت الذروة في "قانون الاختيار الحر" (PEPERA) في عام 1969، والذي أكد وضع بابوا كجزء من جمهورية إندونيسIA.</p>
+                        ">
+                    Baca Selengkapnya
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="makanan" class="section">
+        <h2>Makanan Khas Papua</h2>
+        <div class="three-cols">
+            <div class="item">
+                <img src="papeda.jpg" alt="Papeda">
+                <h3>Papeda</h3>
+                <p>Makanan pokok khas Papua yang terbuat dari sagu, bertekstur seperti lem, dan biasanya disajikan dengan kuah kuning ikan.</p>
+            </div>
+            <div class="item">
+                <img src="ikan-bakar.jpg" alt="Ikan Bakar Manokwari">
+                <h3>Ikan Bakar Manokwari</h3>
+                <p>Ikan tongkol yang dibakar dan disajikan dengan sambal mentah khas yang diulek kasar dan disiram air panas.</p>
+            </div>
+            <div class="item">
+                <img src="kue-sagu.jpg" alt="Kue Sagu">
+                <h3>Kue Sagu</h3>
+                <p>Kue kering yang terbuat dari tepung sagu dan kelapa, memiliki rasa manis dan gurih yang khas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="adat" class="section">
+        <h2>Adat dan Tradisi Papua</h2>
+        <div class="content">
+            <img src="Rumah_Honai.jpg" alt="Adat Papua">
+            <div> 
+                <p>Papua kaya akan tradisi. Salah satu yang paling ikonik adalah rumah adat 'Honai' dari Suku Dani yang berbentuk bulat dengan atap jerami. Upacara adat seperti 'Bakar Batu' menjadi simbol kebersamaan dan perdiamanan. Pakaian adatnya, Koteka, juga merupakan bagian dari identitas budaya yang kuat di wilayah pegunungan.</p>
+                <button class="open-modal-btn"
+                        data-title="Adat & Tradisi Lengkap"
+                        data-content="
+                        <h4>Rumah Honai</h4><p>Honai adalah rumah adat Suku Dani yang mendiami wilayah pegunungan tengah Papua. Rumah ini berbentuk bulat dengan atap kerucut dari jerami. Honai tidak memiliki jendela dan hanya satu pintu untuk menjaga suhu di dalamnya tetap hangat di tengah cuaca pegunungan yang dingin. Selain sebagai tempat tinggal, Honai juga berfungsi sebagai tempat musyawarah, menyimpan alat perang, dan pusat pendidikan non-formal bagi para pemuda.</p><h4>Upacara Bakar Batu</h4><p>Bakar Batu adalah upacara adat penting di Papua yang berfungsi sebagai simbol perdiamanan, rasa syukur, atau untuk menyambut tamu penting. Dalam upacara ini, batu-batu dipanaskan dengan api hingga membara, lalu digunakan untuk memasak daging dan sayuran di dalam sebuah lubang di tanah yang dilapisi daun pisang.</p><h4>Koteka</h4><p>Koteka adalah pakaian adat pria di beberapa suku di pegunungan Papua, seperti Suku Dani, Lani, dan Yali. Koteka terbuat dari labu air yang dikeringkan dan diikatkan di pinggang untuk menutupi alat kelamin.</p>
+
+                        <hr style='margin: 20px 0;'>
+                        <h4 style='color: #65320d;'>In English</h4>
+                        <h4 style='font-style: italic;'>Honai House</h4><p style='font-style: italic;'>Honai is the traditional house of the Dani tribe who inhabit the central highlands of Papua. This house is circular with a conical roof made of straw. The Honai has no windows and only one door to keep the temperature inside warm in the cold mountain weather. Besides being a residence, Honai also functions as a place for deliberation, storing weapons, and a center for non-formal education for young men.</p><h4 style='font-style: italic;'>Bakar Batu (Stone Burning) Ceremony</h4><p style='font-style: italic;'>Bakar Batu is an important traditional ceremony in Papua that serves as a symbol of peace, gratitude, or to welcome important guests. In this ceremony, stones are heated with fire until glowing, then used to cook meat and vegetables in a pit in the ground lined with banana leaves.</p><h4 style='font-style: italic;'>Koteka</h4><p style='font-style: italic;'>Koteka is the traditional attire for men in several tribes in the mountains of Papua, such as the Dani, Lani, and Yali tribes. The Koteka is made from a dried gourd and is tied around the waist to cover the genitals.</p>
+
+                        <hr style='margin: 20px 0;'>
+                        <h4 style='color: #65320d;'>在中文</h4>
+                        <h4>Honai 房屋</h4><p>Honai 是居住在巴布亚中部高地的达尼（Dani）部落的传统房屋。这种房屋呈圆形，盖有圆锥形茅草屋顶。Honai 没有窗户，只有一个门，以在寒冷的山区天气中保持室内温暖。除了作为住所，Honai 还用作商议、储存武器以及对年轻人进行非正规教育的中心。</p><h4>Bakar Batu（烧石）仪式</h4><p>Bakar Batu 是巴布亚一项重要的传统仪式，作为和平、感恩或欢迎重要客人的象征。在这个仪式中，石头被火加热至发光，然后用于在地上铺有香蕉叶的坑中烹煮肉类和蔬菜。</p><h4>Koteka（葫芦鞘）</h4><p>Koteka 是巴布亚山区几个部落（如达尼部落、拉尼部落和亚利部落）男性的传统服饰。Koteka 由干葫芦制成，缠绕在腰间以遮盖生殖器。</p>
+
+                        <hr style='margin: 20px 0;'>
+                        <h4 style='color: #65320d;'>باللغة العربية</h4>
+                        <h4 dir='rtl'>بيت هوناي</h4><p dir='rtl'>هونai هو البيت التقليدي لقبيلة داني التي تسكن المرتفعات الوسطى في بابوا. هذا البيت دائري الشكل وله سقف مخروطي من القش. لا يحتوي الهوناي على نوافذ وباب واحد فقط للحفاظ على درجة الحرارة بالداخل دافئة في طقس الجبال البارد. بالإضافة إلى كونه مسكنًا، يعمل الهونai أيضًا كمكان للمداولات وتخزين الأسلحة ومركز للتعليم غير الرسمي للشباب.</p><h4 dir='rtl'>احتفال باكار باتو (حرق الحجر)</h4><p dir='rtl'>باكار باتو هو احتفال تقليدي مهم في بابوا يرمز إلى السلام أو الامتنان أو الترحيب بالضيوف المهمين. في هذا الاحتفال، يتم تسخين الحجارة بالنار حتى تتوهج، ثم تُستخدم لطهي اللحوم والخضروات في حفرة في الأرض مبطنة بأوراق الموز.</p><h4 dir='rtl'>كوتيكا</h4><p dir='rtl'>كوتيكا هو الزI التقليدي للرجال في عدة قبائل في جبال بابوا، مثل قبائل دani ولاني ويالي. تُصنع الكوتيكا من القرع المجفف وتُربط حول الخصر لتغطية الأعضاء التناسلية.</p>
+                        ">
+                    Baca Selengkapnya
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="peta" class="section">
+        <h2>Peta Interaktif Papua</h2>
+        <div class="map-container">
+            <arcgis-embedded-map 
+                style="height:400px; width:100%; border-radius: 10px;" 
+                item-id="7a2f49ebced349669672977dc7c6d5b5" 
+                theme="light" 
+                center="136.54506088104154,-5.166913419207301"
+                scale="9244648.868618" 
+                portal-url="https://www.arcgis.com">
+            </arcgis-embedded-map>
+        </div>
+    </section>
+
+
+    <section id="video" class="section">
+        <h2>Video tentang Papua</h2>
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/1J4DpHbC8h8?si=tG6H8f-xyH4CWEfA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </section>
+    
+    <footer>
+        <p>© 2025 Profil Daerah Papua </p>
+    </footer>
+
+    
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">×</span>
+            <h2 id="modalTitle">Judul Modal</h2>
+            <div id="modalContent">
+                <p>Ini adalah teks penjelasannya...</p>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        // === KODE SLIDESHOW LAMA (JANGAN DIUBAH) ===
+        let slideIndex = 0;
+        const slides = document.getElementsByClassName("slide");
+
+        function showSlides() {
+            if (slides.length === 0) return; 
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) { slideIndex = 1 }
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 5000); 
+        }
+        showSlides(); 
+        
+
+        // === KODE JAVASCRIPT MODAL / OVERLAY (JANGAN DIUBAH) ===
+        
+        const modal = document.getElementById('infoModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalContent = document.getElementById('modalContent');
+        const closeBtn = document.querySelector('.close-btn');
+        const openBtns = document.querySelectorAll('.open-modal-btn');
+        
+        openBtns.forEach(btn => {
+            btn.onclick = function() {
+                const title = this.dataset.title;
+                const content = this.dataset.content;
+                
+                modalTitle.innerHTML = title;
+                modalContent.innerHTML = content;
+                
+                modal.style.display = 'block';
+            }
+        });
+        
+        closeBtn.onclick = function() {
+            modal.style.display = 'none';
+        }
+        
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+        
+        // ==================================
+        // === KODE BARU UNTUK AUDIO + VOLUME ===
+        // ==================================
+        const audioBtn = document.getElementById('audio-button');
+        const backgroundMusic = document.getElementById('background-music');
+        const volumeSlider = document.getElementById('volume-slider'); // <-- BARU
+        
+        // Setel icon awal jadi Play
+        audioBtn.innerHTML = '►'; // Icon Play ▶
+
+        // Fungsi Play/Pause
+        audioBtn.onclick = function() {
+            if (backgroundMusic.paused) {
+                backgroundMusic.play();
+                audioBtn.innerHTML = '❚❚'; // Icon Pause ||
+            } else {
+                backgroundMusic.pause();
+                audioBtn.innerHTML = '►'; // Icon Play ▶
+            }
+        }
+        
+        // Fungsi Volume Slider (BARU)
+        volumeSlider.oninput = function() {
+            backgroundMusic.volume = this.value;
+        }
+    </script>
+
+</body>
+</html>
